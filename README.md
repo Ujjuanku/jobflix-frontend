@@ -1,46 +1,121 @@
-# Getting Started with Create React App
+# JobFlix – Job Portal Frontend
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+JobFlix is a modern job portal frontend application built using **React** and **TypeScript**.  
+It provides an intuitive interface for candidates to search jobs, view job details, and apply seamlessly.
 
-## Available Scripts
+This project is designed to work with a **Spring Boot + Oracle Database backend** and follows clean frontend architecture and best practices.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- User authentication (Login flow)
+- Job search and job listing
+- Job details view
+- Apply job workflow
+- Success confirmation screen
+- Modular and scalable component structure
+- Responsive UI with Tailwind CSS
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **React Router**
+- **Axios**
+- **Vite**
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📂 Project Structure
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```text
+src/
+├── app/                # App initialization
+├── components/         # Reusable UI components
+├── features/           # Feature-based modules
+├── pages/
+│   └── candidate/
+│       ├── Login.tsx
+│       ├── Search.tsx
+│       └── Success.tsx
+├── routes/             # Application routes
+├── services/           # API service layer
+├── styles/             # Global styles
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+🔗 Backend Integration
 
-### `npm run eject`
+The frontend communicates with a Spring Boot REST API connected to an Oracle XE database.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Backend responsibilities:
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+    Authentication
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+    Job management APIs
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+    Job application APIs
 
-## Learn More
+    Database persistence using JPA/Hibernate
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+⚙️ Environment Setup
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Create a .env file in the project root:
+
+VITE_API_BASE_URL=http://localhost:8080/api
+
+    Note: .env files are excluded from GitHub for security reasons.
+
+▶️ Run Locally
+
+npm install
+npm run dev
+
+Application runs at:
+
+http://localhost:5173
+
+📸 Screens Implemented
+
+    Login Page
+
+    Job Search Page
+
+    Job Details Page
+
+    Application Success Page
+
+🧠 Key Learnings
+
+    Frontend–backend API integration
+
+    Scalable React project structure
+
+    Environment-based configuration
+
+    Clean separation of concerns
+
+    Real-world job portal workflows
+
+📌 Future Enhancements
+
+    JWT-based authentication
+
+    Role-based access (Admin / Candidate)
+
+    Pagination & filters
+
+    Deployment to cloud (Vercel / Netlify)
+
+👨‍💻 Author
+
+Ujjwal Jha
+Frontend Developer | Full Stack Enthusiast
+
+🔗 GitHub: https://github.com/Ujjuanku
+
+
+---
+
